@@ -1,6 +1,6 @@
 # Task 6 — Endterm Practical Task
 
-Starter files for **Task 6** (graded, 50 points, written in class on Friday 11 December 2026) of
+Starter files for **Task 6** (graded, 50 points, written in class on Friday 4 December 2026) of
 *Machine Learning (Python)*, MOP 3231, Narxoz University.
 
 The task text, what to submit and the grading table are in the **Task 6** assignment in Canvas. This repository holds only
